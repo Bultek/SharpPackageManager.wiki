@@ -12,7 +12,7 @@
  10. Create a `currentversions.txt` file in `C:\SPM\config`
  11. Fill the previously created file with `placeholder, 1`
  12. Install ```spm-external-tools```
- 13. Grab [the latest release .zip](https://github.com/Bultek/spm-external-tools/releases/download/latest/)
+ 13. Grab [the latest release .zip](https://github.com/Bultek/spm-external-tools/releases/latest/)
  14. Unpack it to ```C:\SPM\tools```
  12. You're good to go!
 
